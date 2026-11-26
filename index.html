@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>思い出メモ帳</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="theme-family">
+
+<div class="container">
+  <h1>思い出メモ帳</h1>
+
+<!-- ボタン -->
+<div class="tabs">
+<button type="button" class="tab-btn active" data-category="家族">家族</button>
+  <button type="button" class="tab-btn" data-category="恋人">恋人</button>
+    <button type="button" class="tab-btn" data-category="友達">友達</button><button type="button" class="tab-btn" data-category="その他">その他</button>
+</div>
+
+<!-- カレンダーのとこ -->
+  <div class="calendar-box">
+<div class="calendar-header">
+  <button type="button" id="prev-month" aria-label="前の月">＜</button>
+<span id="calendar-title"></span>
+<button type="button" id="next-month" aria-label="次の月">＞</button></div>
+
+      <div class="calendar-weekdays"><span>日</span><span>月</span><span>火</span><span>水</span><span>木</span><span>金</span><span>土</span></div>
+
+<div id="calendar-days" class="calendar-days"></div>
+  </div>
+
+<form id="memo-form">
+    <div class="form-row">
+<input type="text" id="memo-date" placeholder="例: 2026年11月27日" required>
+        <input type="file" id="photo" accept="image/*">
+</div>
+<textarea id="memo-text" rows="3" placeholder="家族の思い出を書いてください..." required></textarea>
+  <button type="submit" id="save-btn">保存する</button>
+</form>
+
+  <div class="filter-bar">
+  <span id="filter-label">すべての思い出</span>
+<button type="button" id="show-all-btn" class="hidden">すべて表示</button>
+  </div>
+
+<!-- 一覧表示 -->
+<div id="memo-list"></div>
+</div>
+
+<script src="./memo.js"></script>
+</body>
+</html>
